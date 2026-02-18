@@ -1,0 +1,1 @@
+Repozytorium zawiera ćwiczenia oraz zadania realizowane w ramach kursu analizy szeregów czasowych. Obejmuje metody modelowania i prognozowania danych w czasie, takie jak modele ARIMA, analiza trendów i sezonowości oraz wizualizację danych czasowych.
